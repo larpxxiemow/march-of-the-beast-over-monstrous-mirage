@@ -1,0 +1,81 @@
+{
+  "replacement_rules": [
+    {
+      "type": "group",
+      "name": "March Of The Beast",
+      "expanded": false,
+      "children": [
+        {
+          "name": "Layer 1",
+          "replace_ids": [
+            130162392348768
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/larpxxiemow/march-of-the-beast-over-monstrous-mirage/raw/refs/heads/main/assets/1.ogg"
+        },
+        {
+          "name": "Layer 2",
+          "replace_ids": [
+            106412504971532
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/larpxxiemow/march-of-the-beast-over-monstrous-mirage/raw/refs/heads/main/assets/2.ogg"
+        },
+        {
+          "name": "Layer 3",
+          "replace_ids": [
+            73158074206972
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/larpxxiemow/march-of-the-beast-over-monstrous-mirage/raw/refs/heads/main/assets/3.ogg"
+        },
+        {
+          "name": "Chase",
+          "replace_ids": [
+            122630456400872
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/larpxxiemow/march-of-the-beast-over-monstrous-mirage/raw/refs/heads/main/assets/4.ogg"
+        }
+      ]
+    },
+    {
+      "name": "False Prophet",
+      "replace_ids": [
+        88279626466849
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/larpxxiemow/march-of-the-beast-over-monstrous-mirage/raw/refs/heads/main/assets/LMS.ogg"
+    },
+    {
+      "type": "group",
+      "name": "Renders",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Noob",
+          "replace_ids": [
+            128552895480708
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/larpxxiemow/march-of-the-beast-over-monstrous-mirage/raw/refs/heads/main/assets/Noob.png"
+        },
+        {
+          "name": "Sixer",
+          "replace_ids": [
+            122077455342322
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/larpxxiemow/march-of-the-beast-over-monstrous-mirage/raw/refs/heads/main/assets/Sixer.png"
+        }
+      ]
+    }
+  ]
+}
